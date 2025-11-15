@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rohit Mewada - Personal Portfolio</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --text-dark: #1f2937;
+            --text-light: #6b7280;
+            --bg-light: #f9fafb;
+            --bg-white: #ffffff;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+        }
+        nav {
+            display: flex; justify-content: space-between; align-items: center;
+            padding: 1rem 5%; background: var(--bg-white);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 100;
+        }
+        .logo { font-weight: bold; font-size: 1.5rem; color: var(--primary-color); }
+        .nav-links a {
+            margin-left: 2rem; text-decoration: none; color: var(--text-dark);
+            font-weight: 500; transition: color 0.3s ease;
+        }
+        .nav-links a:hover { color: var(--primary-color); }
+        section { padding: 4rem 5%; min-height: 80vh; }
+        h2 { font-size: 2.5rem; margin-bottom: 2rem; text-align: center; }
+        #home {
+            display: flex; flex-direction: column; justify-content: center; align-items: center;
+            text-align: center; background: var(--bg-light); min-height: 90vh;
+        }
+        #home h1 { font-size: 3.5rem; margin-bottom: 1rem; }
+        #home p { font-size: 1.5rem; color: var(--text-light); margin-bottom: 2rem; }
+        .btn {
+            display: inline-block; padding: 0.8rem 2rem; background: var(--primary-color);
+            color: white; text-decoration: none; border-radius: 5px; transition: background 0.3s ease;
+        }
+        .btn:hover { opacity: 0.9; }
+        #about { background: var(--bg-white); }
+        .about-content { max-width: 800px; margin: 0 auto; text-align: center; }
+        #skills { background: var(--bg-light); }
+        .skills-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem; max-width: 1000px; margin: 0 auto;
+        }
+        .skill-category h3 { margin-bottom: 1rem; color: var(--primary-color); }
+        .skill-list { list-style: none; }
+        .skill-list li {
+            background: var(--bg-white); padding: 0.5rem 1rem; margin-bottom: 0.5rem;
+            border-radius: 5px; box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        #projects { background: var(--bg-white); }
+        .project-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;
+        }
+        .project-card {
+            border: 1px solid #e5e7eb; border-radius: 10px; overflow: hidden;
+            transition: transform 0.3s ease; background: var(--bg-white);
+        }
+        .project-card:hover { transform: translateY(-5px); box-shadow: 0 10px 15px rgba(0,0,0,0.1); }
+        .project-img {
+            height: 200px; background: #e0e7ff; display: flex; align-items: center;
+            justify-content: center; color: var(--primary-color); font-weight: bold;
+        }
+        .project-info { padding: 1.5rem; }
+        .project-links { margin-top: 1rem; }
+        .project-links a {
+            margin-right: 1rem; color: var(--primary-color); text-decoration: none; font-weight: bold;
+        }
+        .project-links a:hover { text-decoration: underline; }
+        #contact {
+            background: var(--text-dark); color: white; text-align: center;
+            min-height: 40vh; display: flex; flex-direction: column; justify-content: center;
+        }
+        #contact h2 { color: white; }
+        .contact-links {
+            display: flex; justify-content: center; gap: 2rem; margin-top: 2rem;
+            font-size: 1.2rem; flex-wrap: wrap;
+        }
+        .contact-links a {
+            color: white; text-decoration: none; border-bottom: 1px dotted white;
+            transition: all 0.3s ease;
+        }
+        .contact-links a:hover { color: var(--primary-color); border-bottom: 1px solid var(--primary-color); }
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            #home h1 { font-size: 2.5rem; }
+            #home p { font-size: 1.2rem; }
+            .contact-links { flex-direction: column; gap: 1rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Rohit Mewada</div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills & Edu</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <section id="home">
+        <h1>Hi, I'm Rohit Mewada</h1>
+        <p>1st Year B.Tech CSE Student at Delhi Technological University</p>
+        <a href="#projects" class="btn">View My Work</a>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="about-content">
+            <p>
+                Hello! I'm Rohit, a second-year <strong>Computer Science Engineering (CSE)</strong> student at <strong>Delhi Technological University (DTU)</strong>.
+                I am passionate about building software and learning new technologies.
+                Currently, I am focused on strengthening my core concepts in Data Structures and Algorithms.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Education & Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3>Education</h3>
+                <ul class="skill-list">
+                    <li><strong>B.Tech in Computer Science & Engineering</strong><br>Delhi Technological University</li>
+                    <li>First Year (Currently Pursuing)</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3>Technical Skills</h3>
+                <ul class="skill-list">
+                    <li>C / C++ / Python</li>
+                    <li>Data Structures & Algorithms</li>
+                    <li>HTML / CSS / JavaScript</li>
+                    <li>Database Management (SQL)</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3>Tools & Technologies</h3>
+                <ul class="skill-list">
+                     <li>Git / GitHub</li>
+                    <li>VS Code</li>
+                    <li>Linux / Unix Basics</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="project-grid">
+             <div class="project-card">
+                <div class="project-img">Project 1 Image</div>
+                <div class="project-info">
+                    <h3>[Project Name 1]</h3>
+                    <p>Brief description of a project. What problem did it solve?</p>
+                    <div class="project-links">
+                        <a href="#">Live Demo →</a>
+                    </div>
+                </div>
+            </div>
+             <div class="project-card">
+                <div class="project-img">Project 2 Image</div>
+                <div class="project-info">
+                    <h3>[Project Name 2]</h3>
+                    <p>Another project description. Focus on the technologies you used.</p>
+                    <div class="project-links">
+                        <a href="#">Live Demo →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Get In Touch</h2>
+        <p>Feel free to reach out for collaborations or just a friendly hello!</p>
+        <div class="contact-links">
+            <a href="tel:9301598315">📞 +91 93015 98315</a>
+            <a href="mailto:mewadarohit423@gmail.com">✉ Email Me</a>
+            <a href="###" target="_blank">LinkedIn</a>
+            <a href="##" target="_blank">GitHub</a>
+        </div>
+    </section>
+
+</body>
+</html>
